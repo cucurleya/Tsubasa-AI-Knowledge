@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Recommendation",
+  "type": "object",
+  "required": [
+    "id",
+    "unitId",
+    "reason",
+    "source",
+    "verifiedAt"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "unitId": {
+      "type": "string"
+    },
+    "reason": {
+      "type": "string"
+    },
+    "roles": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "synergies": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "source": {
+      "type": "string",
+      "format": "uri"
+    },
+    "verifiedAt": {
+      "type": "string",
+      "format": "date"
+    },
+    "method": {
+      "type": "string"
+    }
+  }
+}
