@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "1.0.0",
+  "knowledgeVersion": "0.1.0",
+  "generatedAt": null,
+  "source": "https://sunagitsunedt.com/",
+  "attribution": "Fan-made community database; game data and assets attributed by source to KLab Inc.",
+  "appBridge": {
+    "protocol": "https",
+    "manifestPath": "/manifest.json",
+    "rawBase": "https://raw.githubusercontent.com/cucurleya/Tsubasa-AI-Knowledge/main",
+    "cachePolicy": "cache-last-known-good"
+  },
+  "datasets": {
+    "characters": {
+      "index": "data/players.json",
+      "count": 0,
+      "status": "empty"
+    },
+    "units": {
+      "index": "data/units/index.json",
+      "count": 0,
+      "status": "empty"
+    },
+    "events": {
+      "index": "data/events/index.json",
+      "count": 0,
+      "status": "empty"
+    },
+    "banners": {
+      "index": "data/banners/index.json",
+      "count": 0,
+      "status": "empty"
+    },
+    "recommendations": {
+      "index": "data/recommendations/index.json",
+      "count": 0,
+      "status": "empty"
+    }
+  },
+  "imagePolicy": {
+    "bulkRedistribution": "not-authorized",
+    "storeOnlyWithPermission": true,
+    "preferSourceReferences": true
+  }
+}
