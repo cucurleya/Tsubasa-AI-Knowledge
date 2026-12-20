@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Dream Team Character",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "source",
+    "verifiedAt"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "nationality": {
+      "type": "string"
+    },
+    "unitIds": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "source": {
+      "type": "string",
+      "format": "uri"
+    },
+    "verifiedAt": {
+      "type": "string",
+      "format": "date"
+    }
+  }
+}
