@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Dream Team Unit",
+  "type": "object",
+  "required": [
+    "id",
+    "characterId",
+    "name",
+    "source",
+    "verifiedAt"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "characterId": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "epithet": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "position": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "GK",
+          "DF",
+          "DM",
+          "AM",
+          "FW"
+        ]
+      }
+    },
+    "type": {
+      "type": "string"
+    },
+    "nationality": {
+      "type": "string"
+    },
+    "overall": {
+      "type": "number"
+    },
+    "attributes": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "number"
+      }
+    },
+    "skills": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "hiddenAbilities": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "bonds": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "iconUrl": {
+      "type": "string",
+      "format": "uri"
+    },
+    "portraitUrl": {
+      "type": "string",
+      "format": "uri"
+    },
+    "evolutionImageUrls": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uri"
+      }
+    },
+    "source": {
+      "type": "string",
+      "format": "uri"
+    },
+    "verifiedAt": {
+      "type": "string",
+      "format": "date"
+    },
+    "license": {
+      "type": "string"
+    },
+    "verificationStatus": {
+      "enum": [
+        "verified",
+        "partial",
+        "unverified"
+      ]
+    }
+  }
+}
